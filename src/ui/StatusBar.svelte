@@ -125,8 +125,10 @@
           aria-label="Download"
           title="Download (⌘S)"
           onclick={onexport}
-          {@attach glow('download')}>download</button
+          {@attach glow('download')}
         >
+          download
+        </button>
       </span>
       <span class="share">
         <button
@@ -134,12 +136,15 @@
           aria-label="Copy share link"
           title="Copy a link to this design"
           onclick={onshare}
-          {@attach glow('share')}>share link</button
+          {@attach glow('share')}
         >
+          share link
+        </button>
         {#if notice}
-          <span class="toast panel" role="status" transition:fly={{ y: 4, duration: 160 }}
-            ><span class="tick" aria-hidden="true">✓</span> {notice}</span
-          >
+          <span class="toast panel" role="status" transition:fly={{ y: 4, duration: 160 }}>
+            <span class="tick" aria-hidden="true">✓</span>
+            {notice}
+          </span>
         {/if}
       </span>
     {/if}
@@ -157,19 +162,23 @@
         title="Previous shuffle (←)"
         disabled={!editor.reel.canBack}
         {@attach glow('reel-back')}
-        onclick={() => editor.stepReel(-1)}>←</button
+        onclick={() => editor.stepReel(-1)}
       >
-      <span class="count" aria-label="Shuffle {editor.reel.position + 1} of {editor.reel.length}"
-        >{editor.reel.length ? `${editor.reel.position + 1}/${editor.reel.length}` : '–'}</span
-      >
+        ←
+      </button>
+      <span class="count" aria-label="Shuffle {editor.reel.position + 1} of {editor.reel.length}">
+        {editor.reel.length ? `${editor.reel.position + 1}/${editor.reel.length}` : '–'}
+      </span>
       <button
         class="icon"
         aria-label="Next shuffle"
         title="Next shuffle (→)"
         disabled={!editor.reel.canForward}
         {@attach glow('reel-forward')}
-        onclick={() => editor.stepReel(1)}>→</button
+        onclick={() => editor.stepReel(1)}
       >
+        →
+      </button>
     </span>
     <span class="sep" role="separator" aria-orientation="vertical"></span>
     <span class="group">
@@ -191,8 +200,10 @@
           aria-label="Monitors"
           aria-pressed={monitors.on}
           title="Lay monitors over the image to see what each would show"
-          onclick={() => monitors.toggle(ui)}>▭▭<span class="name">monitors</span></button
+          onclick={() => monitors.toggle(ui)}
         >
+          ▭▭<span class="name">monitors</span>
+        </button>
       </span>
     </span>
     {#if handles}
@@ -226,16 +237,20 @@
         aria-label="Zoom out"
         title="Zoom out"
         disabled={!view.zoomed}
-        onclick={() => onzoom(1 / ZOOM_STEP)}>−</button
+        onclick={() => onzoom(1 / ZOOM_STEP)}
       >
+        −
+      </button>
       <button
         class="fit"
         aria-label="Fit to window"
         title="Fit to window (0)"
         disabled={!view.zoomed}
         {@attach glow('fit')}
-        onclick={() => view.reset()}>{Math.round(view.zoom * 100)}%</button
+        onclick={() => view.reset()}
       >
+        {Math.round(view.zoom * 100)}%
+      </button>
       <button class="icon" aria-label="Zoom in" title="Zoom in" onclick={() => onzoom(ZOOM_STEP)}>+</button>
     </span>
     {#if onfullscreen}
@@ -245,8 +260,10 @@
         aria-label="Full screen"
         title="Full screen (F)"
         onclick={onfullscreen}
-        {@attach glow('fullscreen')}><Glyph name="fullscreen" /></button
+        {@attach glow('fullscreen')}
       >
+        <Glyph name="fullscreen" />
+      </button>
     {/if}
   </div>
   {#if monitors.on}

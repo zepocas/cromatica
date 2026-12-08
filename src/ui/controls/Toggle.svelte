@@ -10,9 +10,9 @@
   let { checked, label = '', ariaLabel, title, onchange }: Props = $props();
 </script>
 
-<button aria-label={ariaLabel} aria-pressed={checked} {title} onclick={() => onchange(!checked)}
-  >{checked ? '[x]' : '[ ]'}{label ? ` ${label}` : ''}</button
->
+<button aria-label={ariaLabel} aria-pressed={checked} {title} onclick={() => onchange(!checked)}>
+  {checked ? '[x]' : '[ ]'}{label ? ` ${label}` : ''}
+</button>
 
 <style>
   button[aria-pressed='true'] {

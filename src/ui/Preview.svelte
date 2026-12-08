@@ -261,8 +261,10 @@
       class:visible={exitVisible}
       aria-label="Exit full screen"
       title="Exit full screen (Esc)"
-      onclick={onexitfullscreen}>×</button
+      onclick={onexitfullscreen}
     >
+      ×
+    </button>
   {/if}
   {#if error}
     <p class="error">Preview unavailable: {error}</p>

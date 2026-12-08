@@ -39,16 +39,18 @@
   <Group title="arrange each {noun}" ariaLabel="Arrange each {noun}" bind:collapsed={arrangeFolded}>
     <div class="row">
       <span>{noun}</span>
-      <button class="icon" aria-label="{Noun} behind" disabled={picked && place === 0} onclick={() => stepPick(-1)}
-        >◂</button
-      >
+      <button class="icon" aria-label="{Noun} behind" disabled={picked && place === 0} onclick={() => stepPick(-1)}>
+        ◂
+      </button>
       <output aria-label="Picked {noun}">{picked ? `${place + 1} / ${stack.length}` : 'none'}</output>
       <button
         class="icon"
         aria-label="{Noun} in front"
         disabled={picked && place === stack.length - 1}
-        onclick={() => stepPick(1)}>▸</button
+        onclick={() => stepPick(1)}
       >
+        ▸
+      </button>
     </div>
     <div class="row">
       <span>stack</span>
@@ -56,14 +58,18 @@
         class="btn"
         title="Send the {noun} one step back"
         disabled={!picked || place === 0}
-        onclick={() => editor.restack(editor.selectedPlane, 'back')}>back</button
+        onclick={() => editor.restack(editor.selectedPlane, 'back')}
       >
+        back
+      </button>
       <button
         class="btn"
         title="Bring the {noun} one step forward"
         disabled={!picked || place === stack.length - 1}
-        onclick={() => editor.restack(editor.selectedPlane, 'forward')}>forward</button
+        onclick={() => editor.restack(editor.selectedPlane, 'forward')}
       >
+        forward
+      </button>
     </div>
     <SliderRow
       label="size"
@@ -84,15 +90,19 @@
         aria-label="Reset {noun}"
         title="Put this {noun} back where the layout had it"
         disabled={!picked}
-        onclick={() => editor.resetPlane(editor.selectedPlane)}>{noun}</button
+        onclick={() => editor.resetPlane(editor.selectedPlane)}
       >
+        {noun}
+      </button>
       <button
         class="btn"
         aria-label="Reset all"
         title="Undo every move and reorder"
         disabled={!editor.hasShapeEdits}
-        onclick={() => editor.clearPlaneEdits()}>all</button
+        onclick={() => editor.clearPlaneEdits()}
       >
+        all
+      </button>
     </div>
     <p class="hint">drag on the image; arrows nudge</p>
     {#if editor.hasWarp && noun === 'plane'}
@@ -130,8 +140,10 @@
         title="New arrangement of the planes (D)"
         data-seed={editor.planes.seed}
         {@attach glow('pattern-dice')}
-        onclick={() => editor.newPlanesLayout()}><Glyph name="dice" size={DICE_SIZE} /></button
+        onclick={() => editor.newPlanesLayout()}
       >
+        <Glyph name="dice" size={DICE_SIZE} />
+      </button>
     {/snippet}
   </SliderRow>
   <SliderRow
@@ -208,8 +220,10 @@
         title="New arrangement of the ribbons (D)"
         data-seed={editor.aurora.seed}
         {@attach glow('pattern-dice')}
-        onclick={() => editor.newAuroraLayout()}><Glyph name="dice" size={DICE_SIZE} /></button
+        onclick={() => editor.newAuroraLayout()}
       >
+        <Glyph name="dice" size={DICE_SIZE} />
+      </button>
     {/snippet}
   </SliderRow>
   <SliderRow
@@ -239,8 +253,10 @@
         title="New arrangement of the blobs (D)"
         data-seed={editor.blobs.seed}
         {@attach glow('pattern-dice')}
-        onclick={() => editor.newBlobsLayout()}><Glyph name="dice" size={DICE_SIZE} /></button
+        onclick={() => editor.newBlobsLayout()}
       >
+        <Glyph name="dice" size={DICE_SIZE} />
+      </button>
     {/snippet}
   </SliderRow>
   <SliderRow
@@ -311,8 +327,10 @@
         title="New arrangement of the {editor.kind} (D)"
         data-seed={editor.ramp.seed}
         {@attach glow('pattern-dice')}
-        onclick={() => editor.newRampVariation()}><Glyph name="dice" size={DICE_SIZE} /></button
+        onclick={() => editor.newRampVariation()}
       >
+        <Glyph name="dice" size={DICE_SIZE} />
+      </button>
     {/snippet}
   </SliderRow>
 {:else if editor.kind !== 'radial'}

@@ -116,8 +116,10 @@
         <span
           class="text"
           style:font-size="{100 / zone.text.split('\n').length}cqh"
-          style:text-align={zone.align ?? 'center'}>{zone.text}</span
+          style:text-align={zone.align ?? 'center'}
         >
+          {zone.text}
+        </span>
       {/if}
     </div>
   {/each}

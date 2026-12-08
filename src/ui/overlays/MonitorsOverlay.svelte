@@ -167,10 +167,10 @@
       {#if shown}
         <ContextOverlay {design} screen={shown} region={f} {wallpaperAspect} aspect={s.w / s.h} />
       {/if}
-      <span class="label"
-        ><b>{s.id}</b>
-        {s.diagonal}″ {s.portrait ? 'portrait' : s.aspect}</span
-      >
+      <span class="label">
+        <b>{s.id}</b>
+        {s.diagonal}″ {s.portrait ? 'portrait' : s.aspect}
+      </span>
     </div>
   {/each}
 </div>

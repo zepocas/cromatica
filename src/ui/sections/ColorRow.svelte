@@ -68,8 +68,10 @@
     aria-label="Remove color {index + 1}"
     title="Remove this {noun}"
     disabled={!canRemove}
-    onclick={onremove}>×</button
+    onclick={onremove}
   >
+    ×
+  </button>
 </li>
 
 <style>

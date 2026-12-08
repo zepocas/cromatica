@@ -29,8 +29,8 @@
       title={collapsed ? 'Expand' : 'Collapse'}
       onclick={() => (collapsed = !collapsed)}
     >
-      {#if !detached}<span class="arrow" aria-hidden="true">{collapsed ? '▸' : '▾'}</span>{/if}{title}</button
-    >
+      {#if !detached}<span class="arrow" aria-hidden="true">{collapsed ? '▸' : '▾'}</span>{/if}{title}
+    </button>
     <!-- The list of a detached section opens outside the panel: the heart follows the title, and the arrow at the end points where it goes. -->
     {#if detached && tools}{@render tools()}{/if}
     <button
@@ -46,8 +46,10 @@
         aria-hidden="true"
         tabindex="-1"
         title={collapsed ? 'Expand' : 'Collapse'}
-        onclick={() => (collapsed = !collapsed)}>{collapsed ? '▸' : '◂'}</button
+        onclick={() => (collapsed = !collapsed)}
       >
+        {collapsed ? '▸' : '◂'}
+      </button>
     {:else if tools}
       {@render tools()}
     {/if}

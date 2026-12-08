@@ -107,29 +107,37 @@
       aria-label="Shuffle colors"
       title="New colors, same layout (W)"
       {@attach glow('colors-new')}
-      onclick={() => editor.shuffleColors()}><Glyph name="shuffle" /></button
+      onclick={() => editor.shuffleColors()}
     >
+      <Glyph name="shuffle" />
+    </button>
     <button
       class="icon"
       aria-label="Shuffle color order"
       title="Same colors, in a different order (R)"
       {@attach glow('colors-order')}
-      onclick={() => palette.shuffleOrder()}><Glyph name="swap" /></button
+      onclick={() => palette.shuffleOrder()}
     >
+      <Glyph name="swap" />
+    </button>
     <button
       class="icon"
       aria-label="Colors from image"
       title="Take the colors from an image (or drop one on the window); it never leaves your browser"
-      onclick={() => fileInput.click()}><Glyph name="image" /></button
+      onclick={() => fileInput.click()}
     >
+      <Glyph name="image" />
+    </button>
     {#if editor.pins.canPin}
       <button
         class="icon"
         aria-label="Pick colors on the image"
         title="Drag pins over the image to choose each color"
         aria-pressed={editor.pins.pinning}
-        onclick={() => (editor.pins.pinning = !editor.pins.pinning)}><Glyph name="pins" /></button
+        onclick={() => (editor.pins.pinning = !editor.pins.pinning)}
       >
+        <Glyph name="pins" />
+      </button>
     {/if}
     <input bind:this={fileInput} type="file" accept="image/*" hidden aria-label="Image file" onchange={onImagePicked} />
   {/snippet}
@@ -190,8 +198,10 @@
               ? 'Add a color'
               : 'Add a stop (or click the strip)'}
           disabled={!editor.canAddColor}
-          onclick={() => editor.addColor()}>+ add {noun}</button
+          onclick={() => editor.addColor()}
         >
+          + add {noun}
+        </button>
       </li>
     {/if}
   </ul>
@@ -207,8 +217,10 @@
         class="btn"
         aria-label="Reset adjustments"
         title="Back to the original colors"
-        onclick={() => palette.resetAdjustments()}>reset</button
+        onclick={() => palette.resetAdjustments()}
       >
+        reset
+      </button>
     </div>
   {/if}
 

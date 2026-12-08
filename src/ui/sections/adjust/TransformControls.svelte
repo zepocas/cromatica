@@ -45,30 +45,32 @@
   display={degrees}
 >
   {#snippet trailing()}
-    <button class="icon" aria-label="Rotate left" title="Rotate 90° left" onclick={() => editor.rotateBy(90)}
-      ><Glyph name="turn-left" /></button
-    >
-    <button class="icon" aria-label="Rotate right" title="Rotate 90° right" onclick={() => editor.rotateBy(-90)}
-      ><Glyph name="turn-right" /></button
-    >
+    <button class="icon" aria-label="Rotate left" title="Rotate 90° left" onclick={() => editor.rotateBy(90)}>
+      <Glyph name="turn-left" />
+    </button>
+    <button class="icon" aria-label="Rotate right" title="Rotate 90° right" onclick={() => editor.rotateBy(-90)}>
+      <Glyph name="turn-right" />
+    </button>
   {/snippet}
 </SliderRow>
 <div class="row">
   <span>flip</span>
-  <button class="icon" aria-label="Flip horizontally" title="Mirror left ↔ right" onclick={() => editor.flip('x')}
-    ><Glyph name="flip-x" /></button
-  >
-  <button class="icon" aria-label="Flip vertically" title="Mirror top ↔ bottom" onclick={() => editor.flip('y')}
-    ><Glyph name="flip-y" /></button
-  >
+  <button class="icon" aria-label="Flip horizontally" title="Mirror left ↔ right" onclick={() => editor.flip('x')}>
+    <Glyph name="flip-x" />
+  </button>
+  <button class="icon" aria-label="Flip vertically" title="Mirror top ↔ bottom" onclick={() => editor.flip('y')}>
+    <Glyph name="flip-y" />
+  </button>
   <span class="spacer"></span>
   <button
     class="btn"
     aria-label="Reset"
     title="Undo rotate, zoom, position and flips"
     disabled={!editor.isTransformed}
-    onclick={() => editor.resetTransform()}>reset</button
+    onclick={() => editor.resetTransform()}
   >
+    reset
+  </button>
 </div>
 <p class="hint">alt-drag moves the image, alt-scroll zooms it</p>
 

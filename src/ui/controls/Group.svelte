@@ -25,10 +25,10 @@
       title={verb}
       onclick={() => (collapsed = !collapsed)}
     >
-      <span class="arrow" aria-hidden="true">{collapsed ? '▸' : '▾'}</span>{title}{#if note}<span class="note"
-          >{note}</span
-        >{/if}</button
-    >
+      <span class="arrow" aria-hidden="true">{collapsed ? '▸' : '▾'}</span>{title}{#if note}<span class="note">
+          {note}
+        </span>{/if}
+    </button>
     <button class="line" aria-hidden="true" tabindex="-1" title={verb} onclick={() => (collapsed = !collapsed)}
     ></button>
   </div>

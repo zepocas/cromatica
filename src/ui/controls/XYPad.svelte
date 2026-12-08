@@ -127,9 +127,9 @@
   <div class="read">
     <output>x {signed(x)}</output>
     <output>y {signed(y)}</output>
-    <button class="btn" aria-label="Centre the image" disabled={x === 0 && y === 0} onclick={() => onchange(0, 0)}
-      >centre</button
-    >
+    <button class="btn" aria-label="Centre the image" disabled={x === 0 && y === 0} onclick={() => onchange(0, 0)}>
+      centre
+    </button>
   </div>
 </div>
 

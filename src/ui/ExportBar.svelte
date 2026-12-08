@@ -22,15 +22,19 @@
       aria-label="Shuffle"
       title="Shuffle (Space)"
       {@attach glow('shuffle')}
-      onclick={() => editor.shuffle()}>shuffle</button
+      onclick={() => editor.shuffle()}
     >
+      shuffle
+    </button>
     <button
       class="secondary box"
       aria-label="More like this"
       aria-pressed={ui.exploring}
       title="More like this: variations of this design (M)"
-      onclick={() => (ui.exploring = !ui.exploring)}>more like this</button
+      onclick={() => (ui.exploring = !ui.exploring)}
     >
+      more like this
+    </button>
   </div>
 </footer>
 

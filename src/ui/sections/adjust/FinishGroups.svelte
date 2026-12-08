@@ -60,8 +60,10 @@
             <button
               aria-pressed={editor.finish.bandStyle === style}
               title={BAND_TITLES[i]}
-              onclick={() => (editor.finish.bandStyle = style)}>{LETTERS[i]}</button
+              onclick={() => (editor.finish.bandStyle = style)}
             >
+              {LETTERS[i]}
+            </button>
           {/each}
         </span>
       {/snippet}

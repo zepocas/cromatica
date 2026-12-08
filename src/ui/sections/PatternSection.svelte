@@ -91,8 +91,10 @@
       disabled={editor.warp.shape === 'none'}
       data-seed={editor.warp.seed}
       {@attach glow('warp-dice')}
-      onclick={() => editor.newWarpVariation()}><Glyph name="dice" size={DICE_SIZE} /></button
+      onclick={() => editor.newWarpVariation()}
     >
+      <Glyph name="dice" size={DICE_SIZE} />
+    </button>
   </div>
   <div class="row">
     <span>size</span>
