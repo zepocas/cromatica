@@ -85,8 +85,10 @@
     class="icon"
     aria-label="Base hue from selected color"
     title="Use the selected color's hue"
-    onclick={() => palette.setBaseHueEnabled(true, selectedHue)}><Glyph name="crosshair" /></button
+    onclick={() => palette.setBaseHueEnabled(true, selectedHue)}
   >
+    <Glyph name="crosshair" />
+  </button>
 </div>
 <div class="row">
   <span>edit</span>

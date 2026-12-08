@@ -69,8 +69,10 @@
         aria-pressed={!!current}
         title={current ? 'Remove from favourites (K)' : 'Keep in favourites (K)'}
         {@attach glow('favourite')}
-        onclick={() => favourites.toggle(design)}>{current ? '♥' : '♡'}</button
+        onclick={() => favourites.toggle(design)}
       >
+        {current ? '♥' : '♡'}
+      </button>
       <span class="count" title="{favourites.items.length} favourites">{favourites.items.length}</span>
     {/snippet}
   </Section>
@@ -111,8 +113,10 @@
               class="remove"
               aria-label="Remove favourite {i + 1}"
               title="Remove from favourites"
-              onclick={() => favourites.remove(fav.id)}>×</button
+              onclick={() => favourites.remove(fav.id)}
             >
+              ×
+            </button>
           </li>
         {/each}
       </ul>

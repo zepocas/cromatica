@@ -19,9 +19,9 @@
 <div class="row" role="group" aria-label={ariaLabel}>
   <span>{label}</span>
   {#each options as option (option.value)}
-    <button aria-pressed={value === option.value} title={option.title} onclick={() => onchange(option.value)}
-      >{value === option.value ? `[${option.value}]` : ` ${option.value} `}</button
-    >
+    <button aria-pressed={value === option.value} title={option.title} onclick={() => onchange(option.value)}>
+      {value === option.value ? `[${option.value}]` : ` ${option.value} `}
+    </button>
   {/each}
 </div>
 

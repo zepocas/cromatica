@@ -100,8 +100,10 @@
       onclick={() => {
         preview(null);
         saved.remove(item.id);
-      }}>×</button
+      }}
     >
+      ×
+    </button>
   </li>
 {/snippet}
 
@@ -111,8 +113,10 @@
     aria-label={current ? 'Remove these colors from saved palettes' : 'Save these colors'}
     aria-pressed={!!current}
     title={current ? 'Remove from saved palettes' : `Save these colors (up to ${SAVED_PALETTES_LIMIT})`}
-    onclick={() => saved.toggle(editor.paletteColors)}>{current ? '♥' : '♡'}</button
+    onclick={() => saved.toggle(editor.paletteColors)}
   >
+    {current ? '♥' : '♡'}
+  </button>
   <div class="fit" bind:clientWidth={stripWidth}>
     {#if saved.items.length === 0}
       <span class="hint">save these colors</span>
@@ -129,8 +133,10 @@
               aria-expanded={open}
               aria-label={open ? 'Close saved palettes' : 'More saved palettes'}
               title={open ? 'Close' : `${hidden.length} more saved palettes`}
-              onclick={() => (open = !open)}>{open ? '‹' : '›'}</button
+              onclick={() => (open = !open)}
             >
+              {open ? '‹' : '›'}
+            </button>
           </li>
         {/if}
       </ul>

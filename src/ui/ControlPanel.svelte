@@ -139,8 +139,10 @@
         ui.tips = !ui.tips;
         if (ui.tips) ui.shortcuts = false;
       }}
-      {@attach glow('tips')}><Glyph name="tips" /></button
+      {@attach glow('tips')}
     >
+      <Glyph name="tips" />
+    </button>
     <button
       class="icon"
       aria-label="Shortcuts"
@@ -150,27 +152,40 @@
         ui.shortcuts = !ui.shortcuts;
         if (ui.shortcuts) ui.tips = false;
       }}
-      {@attach glow('shortcuts')}>?</button
+      {@attach glow('shortcuts')}
     >
-    <button class="icon" aria-label="Undo" title="Undo (⌘Z)" disabled={!canUndo} onclick={onundo} {@attach glow('undo')}
-      ><Glyph name="undo" /></button
+      ?
+    </button>
+    <button
+      class="icon"
+      aria-label="Undo"
+      title="Undo (⌘Z)"
+      disabled={!canUndo}
+      onclick={onundo}
+      {@attach glow('undo')}
     >
+      <Glyph name="undo" />
+    </button>
     <button
       class="icon"
       aria-label="Redo"
       title="Redo (⇧⌘Z)"
       disabled={!canRedo}
       onclick={onredo}
-      {@attach glow('redo')}><Glyph name="redo" /></button
+      {@attach glow('redo')}
     >
+      <Glyph name="redo" />
+    </button>
     <button
       class="icon"
       aria-expanded={!ui.collapsed}
       aria-label={ui.collapsed ? 'Expand panel' : 'Collapse panel'}
       title={ui.collapsed ? 'Expand panel (P)' : 'Collapse panel (P)'}
       {@attach glow('panel-fold')}
-      onclick={() => (ui.collapsed = !ui.collapsed)}><Glyph name={ui.collapsed ? 'unfold' : 'fold'} /></button
+      onclick={() => (ui.collapsed = !ui.collapsed)}
     >
+      <Glyph name={ui.collapsed ? 'unfold' : 'fold'} />
+    </button>
   </header>
 
   {#if !ui.collapsed}

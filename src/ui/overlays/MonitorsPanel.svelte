@@ -24,13 +24,17 @@
       <button
         aria-pressed={monitors.fit === 'span'}
         title="Cover all monitors at the image's own proportions, cropped on one side"
-        onclick={() => (monitors.fit = 'span')}>span</button
+        onclick={() => (monitors.fit = 'span')}
       >
+        span
+      </button>
       <button
         aria-pressed={monitors.fit === 'stretch'}
         title="Bend the image to exactly fit all monitors"
-        onclick={() => (monitors.fit = 'stretch')}>stretch</button
+        onclick={() => (monitors.fit = 'stretch')}
       >
+        stretch
+      </button>
     </span>
   </div>
   {#each monitors.screens as s (s.id)}
@@ -55,15 +59,19 @@
         class="icon"
         aria-label="Turn monitor {s.id}"
         title={s.portrait ? 'Portrait: turn to landscape' : 'Landscape: turn to portrait'}
-        onclick={() => monitors.change(s.id, { portrait: !s.portrait })}><Glyph name="turn-right" /></button
+        onclick={() => monitors.change(s.id, { portrait: !s.portrait })}
       >
+        <Glyph name="turn-right" />
+      </button>
       <button
         class="icon"
         aria-label="Remove monitor {s.id}"
         title="Remove"
         disabled={monitors.screens.length < 2}
-        onclick={() => monitors.remove(s.id)}>×</button
+        onclick={() => monitors.remove(s.id)}
       >
+        ×
+      </button>
     </div>
   {/each}
   <div class="row actions">

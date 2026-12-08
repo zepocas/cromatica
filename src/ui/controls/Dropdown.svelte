@@ -176,10 +176,11 @@
   onclick={() => (open ? hide() : show())}
   onkeydown={onKeyDown}
   onkeyup={(e) => e.key === ' ' && e.preventDefault()}
-  ><span class="label">{current ? labelOf(current) : placeholder}</span>{#if icon && current}{@render icon(
-      current.value,
-    )}{/if}</button
 >
+  <span class="label">{current ? labelOf(current) : placeholder}</span>{#if icon && current}{@render icon(
+      current.value,
+    )}{/if}
+</button>
 
 {#if open}
   <ul
